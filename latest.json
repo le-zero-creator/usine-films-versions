@@ -1,14 +1,12 @@
 {
   "usine": {
-    "version": "1.0.0",
-    "url": "https://github.com/le-zero-creator/usine-films-versions/releases/download/v1.0.0/UsineFilms-1.0.0-setup.exe",
-    "sha256": "60214b6341e8562ee830267169ebacec6861b8ac8edf54415e646583fbd7ea77",
-    "taille": 51364683,
+    "version": "1.0.1",
+    "url": "https://github.com/le-zero-creator/usine-films-versions/releases/download/v1.0.1/UsineFilms-1.0.1-setup.exe",
+    "sha256": "a1a9618f540d3987505781594b06ea76e37c32f7486d3b915bc84fffad0ee63b",
+    "taille": 51366955,
     "notes": [
-      "Les mises à jour arrivent toutes seules : un clic sur « Installer maintenant » suffit.",
-      "OmniFlash 1.2 est disponible dans les Réglages.",
-      "Le robot ne marque plus un clip comme refusé tant qu'il est en cours de génération.",
-      "Quand un problème arrive, l'usine propose quoi faire."
+      "La fenêtre noire ne s'affiche plus : l'usine tourne discrètement, avec une icône près de l'horloge.",
+      "Fermer la fenêtre de l'usine l'arrête complètement (le robot aussi)."
     ]
   }
 }
