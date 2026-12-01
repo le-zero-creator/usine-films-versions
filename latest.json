@@ -1,0 +1,14 @@
+{
+  "usine": {
+    "version": "1.0.0",
+    "url": "https://github.com/le-zero-creator/usine-films-versions/releases/download/v1.0.0/UsineFilms-1.0.0-setup.exe",
+    "sha256": "f07a73e7ae24f478d944a92adbd93830034d0cd4820c240741370cbf7d7a56d7",
+    "taille": 51348334,
+    "notes": [
+      "Les mises à jour arrivent toutes seules : un clic sur « Installer maintenant » suffit.",
+      "OmniFlash 1.2 est disponible dans les Réglages.",
+      "Le robot ne marque plus un clip comme refusé tant qu'il est en cours de génération.",
+      "Des écrans plus simples, avec moins de texte."
+    ]
+  }
+}
