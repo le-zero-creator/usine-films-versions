@@ -2,8 +2,8 @@
   "usine": {
     "version": "1.0.0",
     "url": "https://github.com/le-zero-creator/usine-films-versions/releases/download/v1.0.0/UsineFilms-1.0.0-setup.exe",
-    "sha256": "824343c8d0d835d37d87bc7c4475039c35f53c72562c876b39f14bcef200cb4c",
-    "taille": 51372722,
+    "sha256": "60214b6341e8562ee830267169ebacec6861b8ac8edf54415e646583fbd7ea77",
+    "taille": 51364683,
     "notes": [
       "Les mises à jour arrivent toutes seules : un clic sur « Installer maintenant » suffit.",
       "OmniFlash 1.2 est disponible dans les Réglages.",
