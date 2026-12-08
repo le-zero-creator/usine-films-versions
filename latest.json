@@ -1,15 +1,12 @@
 {
   "usine": {
-    "version": "1.1.0",
-    "url": "https://github.com/le-zero-creator/usine-films-versions/releases/download/v1.1.0/UsineFilms-1.1.0-setup.exe",
-    "sha256": "60acbca2fc077ebc9261dafe24d8036e489e5fa29f4deb1d6b2374cdeb3eff7f",
-    "taille": 51369462,
+    "version": "1.0.1",
+    "url": "https://github.com/le-zero-creator/usine-films-versions/releases/download/v1.0.1/UsineFilms-1.0.1-setup.exe",
+    "sha256": "a1a9618f540d3987505781594b06ea76e37c32f7486d3b915bc84fffad0ee63b",
+    "taille": 51366955,
     "notes": [
-      "Comptes : supprimer, changer l'ordre, exclure, ou cocher « Comptes choisis ».",
-      "Un compte sans Flow (pays ou accès refusé) est passé. Le robot ne boucle plus dessus.",
-      "Plus de faux « crédits épuisés » pendant qu'une vidéo se génère, et Chrome s'ouvre plus grand.",
-      "La vérification « C'est fait » reste visible, et une mise à jour reprend après une coupure.",
-      "Le modèle par défaut est OmniFlash 1.2. Un clip (360p, 8 s) coûte 8 crédits."
+      "La fenêtre noire ne s'affiche plus : l'usine tourne discrètement, avec une icône près de l'horloge.",
+      "Fermer la fenêtre de l'usine l'arrête complètement (le robot aussi)."
     ]
   }
 }
