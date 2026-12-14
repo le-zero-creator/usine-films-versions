@@ -1,16 +1,16 @@
 {
   "usine": {
-    "version": "1.1.0",
-    "url": "https://github.com/le-zero-creator/usine-films-versions/releases/download/v1.1.0/UsineFilms-1.1.0-setup.exe",
-    "sha256": "f1226861742a4ae4d143b84a865731806dc78538805fbac1ebbef5675ce56ac9",
-    "taille": 51378390,
+    "version": "1.3.1",
+    "url": "https://github.com/le-zero-creator/usine-films-versions/releases/download/v1.3.1/UsineFilms-1.3.1-setup.exe",
+    "sha256": "447080ca845cb7541132a4f37a6121fb01a1ec36248e393f7d14816e44bbf81b",
+    "taille": 54246801,
     "notes": [
-      "Comptes : supprimer, changer l'ordre, exclure, ou cocher « Comptes choisis ».",
-      "Un compte sans Flow (pays ou accès refusé) est passé. Le robot ne boucle plus dessus.",
-      "Plus de faux « crédits épuisés » pendant qu'une vidéo se génère, et Chrome s'ouvre plus grand.",
-      "La vérification « C'est fait » reste visible, et une mise à jour reprend après une coupure.",
-      "Le modèle par défaut est OmniFlash 1.2. Un clip (360p, 8 s) coûte 8 crédits.",
-      "Les mises à jour se voient : bandeau, barre de progression, Plus tard, et option de téléchargement automatique dans Réglages."
+      "Moins de clips payés deux fois, et comptes signalés par Google ou sans accès à Flow mis de côté avec leur motif.",
+      "Solde lu aussi sur les comptes Google en anglais.",
+      "Comptes : importer une liste d'adresses, les connecter un par un, et les contrôler sans dépenser de crédit.",
+      "Assemblage : animation « S'abonner + cloche » ajoutée sur les plans CTA, et plus de gel sur les longs films.",
+      "Mise à jour plus sûre : si la nouvelle version ne démarre pas, l'ancienne revient toute seule.",
+      "Ajouter un compte : la fenêtre Google reste ouverte le temps de vous connecter."
     ]
   }
 }
