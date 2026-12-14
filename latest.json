@@ -1,16 +1,16 @@
 {
   "usine": {
-    "version": "1.3.1",
-    "url": "https://github.com/le-zero-creator/usine-films-versions/releases/download/v1.3.1/UsineFilms-1.3.1-setup.exe",
-    "sha256": "447080ca845cb7541132a4f37a6121fb01a1ec36248e393f7d14816e44bbf81b",
-    "taille": 54246801,
+    "version": "1.3.2",
+    "url": "https://github.com/le-zero-creator/usine-films-versions/releases/download/v1.3.2/UsineFilms-1.3.2-setup.exe",
+    "sha256": "453d494de4f1bb8978fd5f9133b65d9e9f02e710ac0fcaee22d3ab19804cf0e3",
+    "taille": 54241467,
     "notes": [
-      "Moins de clips payés deux fois, et comptes signalés par Google ou sans accès à Flow mis de côté avec leur motif.",
-      "Solde lu aussi sur les comptes Google en anglais.",
-      "Comptes : importer une liste d'adresses, les connecter un par un, et les contrôler sans dépenser de crédit.",
-      "Assemblage : animation « S'abonner + cloche » ajoutée sur les plans CTA, et plus de gel sur les longs films.",
-      "Mise à jour plus sûre : si la nouvelle version ne démarre pas, l'ancienne revient toute seule.",
-      "Ajouter un compte : la fenêtre Google reste ouverte le temps de vous connecter."
+      "Important : installez cette version une fois à la main depuis le Drive ; ensuite le bouton Installer fonctionne.",
+      "« Installer maintenant » installe vraiment la mise à jour, puis rouvre l'usine.",
+      "Moins de clips payés deux fois ; comptes signalés ou sans accès à Flow mis de côté avec leur motif.",
+      "Comptes : importer une liste d'adresses, les connecter un par un, les contrôler ; ajout de compte corrigé.",
+      "Animation « S'abonner + cloche » sur les plans CTA, et plus de gel sur les longs films.",
+      "Mise à jour plus sûre : si la nouvelle version ne démarre pas, l'ancienne revient toute seule."
     ]
   }
 }
