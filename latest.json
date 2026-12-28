@@ -1,15 +1,16 @@
 {
   "usine": {
-    "version": "1.3.6",
-    "url": "https://github.com/le-zero-creator/usine-films-versions/releases/download/v1.3.6/UsineFilms-1.3.6-setup.exe",
-    "sha256": "f00c1319f815cd97e0acff87950acc47c2fa1c519f303640b0f313c14acbea91",
-    "taille": 54992923,
+    "version": "1.3.7",
+    "url": "https://github.com/le-zero-creator/usine-films-versions/releases/download/v1.3.7/UsineFilms-1.3.7-setup.exe",
+    "sha256": "66f3c976a6e1ea95c3f899f6ad02a004b2424624e1329dc41fb64643769c0634",
+    "taille": 55219011,
     "notes": [
-      "Écrans de portable : plus rien de coupé ; films en grille ou en liste, aperçu avec cercle animé.",
-      "Vidéos : chaque état a sa couleur, le clip en cours est bien visible ; refus de Google Flow détectés et gardés.",
-      "Prompts : modifier et relancer un clip, actualiser le fichier, ajouter des prompts à la suite.",
-      "Shorts 9:16 assemblés en 9:16 ; statistiques en couleurs avec graphiques.",
-      "Profil et Comptes épurés ; la couleur choisie s'applique partout ; le son se règle dans Réglages ; visite guidée refaite."
-    ]
+      "Écran de licence refait, menu et logo qui suivent la couleur choisie, onde fluide au passage clair/sombre.",
+      "Guide de bon démarrage réécrit en 6 étapes détaillées.",
+      "Mode Agent de Flow : le robot ne le rallume plus en boucle ; « Parcourir… » ne reste plus bloqué et retient le dernier dossier.",
+      "Comptes mis de côté : retour à la vraie heure d'actualisation, +50 crédits au retour automatique seulement.",
+      "Mises à jour signées : le logiciel refuse une fiche de mise à jour non signée ou modifiée."
+    ],
+    "signature": "fiaeLfcqDTf3SohkTct5W1Iv/BXuRTF5uEUs338Bs8dHNKH14mleJIjhVWSxsV31CvihvdVYjvdwzX9g0mN0CQ=="
   }
 }
