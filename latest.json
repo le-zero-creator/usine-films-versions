@@ -1,16 +1,16 @@
 {
   "usine": {
-    "version": "1.3.7",
-    "url": "https://github.com/le-zero-creator/usine-films-versions/releases/download/v1.3.7/UsineFilms-1.3.7-setup.exe",
-    "sha256": "66f3c976a6e1ea95c3f899f6ad02a004b2424624e1329dc41fb64643769c0634",
-    "taille": 55219011,
+    "version": "1.3.8",
+    "url": "https://github.com/le-zero-creator/usine-films-versions/releases/download/v1.3.8/UsineFilms-1.3.8-setup.exe",
+    "sha256": "3fa75798ea63c713ee56be432395f281bca32abb62ef32539bdbb3362100641d",
+    "taille": 55246617,
     "notes": [
-      "Écran de licence refait, menu et logo qui suivent la couleur choisie, onde fluide au passage clair/sombre.",
-      "Guide de bon démarrage réécrit en 6 étapes détaillées.",
-      "Mode Agent de Flow : le robot ne le rallume plus en boucle ; « Parcourir… » ne reste plus bloqué et retient le dernier dossier.",
-      "Comptes mis de côté : retour à la vraie heure d'actualisation, +50 crédits au retour automatique seulement.",
-      "Mises à jour signées : le logiciel refuse une fiche de mise à jour non signée ou modifiée."
+      "Nouvelle télécommande téléphone (usine-films.web.app) : design modernisé, 6 thèmes couleur et passage jour/nuit fluide.",
+      "Nouvel onglet Comptes sur le téléphone : crédits, pauses et « Réutiliser ce compte maintenant ».",
+      "Depuis le téléphone : corriger et relancer un prompt refusé par Flow, passer un clip, assembler le film et piloter le robot.",
+      "Vraies notifications même écran verrouillé et statut « PC hors ligne » instantané.",
+      "Petit bouton « ? » à côté de « Relier le téléphone » : la version téléphone est une télécommande de l'ordinateur, elle ne génère pas seule."
     ],
-    "signature": "fiaeLfcqDTf3SohkTct5W1Iv/BXuRTF5uEUs338Bs8dHNKH14mleJIjhVWSxsV31CvihvdVYjvdwzX9g0mN0CQ=="
+    "signature": "cZg1PaXMJKfuwVMsfLgqMKXd6PfUpxV8nTlLAj3YD22vakpYphnOoneXUeJMULQxxhu4umHFsM6A28z/v9acDg=="
   }
 }
